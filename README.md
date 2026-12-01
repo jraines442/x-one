@@ -26,7 +26,7 @@ X-one is a TypeScript CLI tool that scaffolds modern web applications with **zer
 
 ## Demo
 
-https://github.com/jraines442/x-one/blob/main/x-one-demo.mp4
+[x-one-demo.mp4](https://github.com/user-attachments/assets/f5007649-eeec-4d24-b0c8-f2fc2bb23de4)
   
 ## Quick Start
 
