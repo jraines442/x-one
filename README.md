@@ -24,6 +24,10 @@ X-one is a TypeScript CLI tool that scaffolds modern web applications with **zer
 - **Next.js** - Full-featured React framework
 - **Vite** - Lightweight vanilla TypeScript projects
 
+## Demo
+
+https://github.com/jraines442/x-one/blob/main/x-one-demo.mp4
+  
 ## Quick Start
 
 ### Installation
